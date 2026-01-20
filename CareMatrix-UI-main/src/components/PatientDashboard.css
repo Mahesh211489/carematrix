@@ -1,0 +1,188 @@
+/* ✅ Main Container */
+.dashboard-container {
+  padding: 10px;
+  background-color: #f8f9fa;
+  max-width: 100%;
+}
+
+/* ✅ Top Bar */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 15px 30px;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+}
+
+.top-bar h1 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* ✅ Profile & Logout Icons */
+.icons {
+  display: flex;
+  gap: 15px;
+  font-size: 22px;
+  cursor: pointer;
+  align-items: center;
+  position: absolute;
+  right: 80px;
+}
+
+.icons .icon {
+  width: 25%;
+  height: 25%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  border-radius: 50%;
+  transition: background-color 0.3s;
+  color: black;
+}
+
+.icons .icon:hover {
+  background-color: #f0f0f0;
+}
+
+/* ✅ Profile Modal */
+.profile-modal {
+  position: absolute;
+  top: 60px;
+  right: 20px;
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* ✅ Telemedicine Button */
+.telemedicine-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;              /* gap-2 => 8px */
+  padding: 0.5rem 1rem;     /* py-2 px-4 => 8px top/bottom, 16px left/right */
+  font-size: 0.875rem;      /* text-sm => 14px */
+  font-weight: 500;         /* font-medium */
+  color: white;
+  background-color: #16a34a; /* bg-green-600 */
+  border-radius: 0.375rem;  /* rounded-md => 6px */
+  border: 0;
+  transition: background-color 0.2s ease; /* transition-colors */
+}
+
+.telemedicine-btn:hover {
+  background-color: #15803d; /* hover:bg-green-700 */
+}
+
+/* ✅ Schedule appointment Button  appointment-btn*/
+.appointment-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;              /* gap-2 => 8px */
+  padding: 0.5rem 1rem;     /* py-2 px-4 => 8px top/bottom, 16px left/right */
+  font-size: 0.875rem;      /* text-sm => 14px */
+  font-weight: 500;         /* font-medium */
+  color: white;
+  background-color: #1651a3; /* bg-green-600 */
+  border-radius: 0.375rem;  /* rounded-md => 6px */
+  border: 0;
+  transition: background-color 0.2s ease; /* transition-colors */
+}
+
+.appointment-btn:hover {
+  background-color: #2d5287; /* hover:bg-green-700 */
+}
+
+/* ✅ Patient Grid Layout */
+.patient-grid-layout {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 50px;
+}
+
+/* ✅ Card Styling */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.wide-card {
+  width: 100%;
+}
+
+/* ✅ Allergy Section */
+.allergy-list {
+  background: #fde8e8;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 5px;
+    color: red;
+}
+
+/* ✅ Condition Section */
+.condition-list {
+  background: #fff3cd;
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 5px;
+}
+
+/* ✅ Insurance Section */
+.insurance-info {
+  background: #d4edda;
+  padding: 10px;
+  border-radius: 5px;
+  color: green;
+}
+
+/* ✅ Surgery Section */
+.surgery-list {
+  background: #f5f5f5;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+/* ✅ Prescription Section */
+.prescription-list {
+  background: #d6eaff;
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 5px;
+  color: #007bff;
+}
+
+/* ✅ Responsive Design */
+@media screen and (max-width: 1200px) {
+  .grid-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .search-box {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .search-button {
+    width: 100%;
+  }
+
+  .grid-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .icons {
+    gap: 10px;
+    font-size: 18px;
+  }
+}
